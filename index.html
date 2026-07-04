@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Harbor Cafe</title>
+    <meta
+      name="description"
+      content="A cozy cafe serving handcrafted coffee, fresh pastries, and warm comfort."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav-bar">
+        <a class="brand" href="#home">Harbor Cafe</a>
+        <button class="nav-toggle" aria-label="Open navigation">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <nav class="site-nav">
+          <a href="#menu">Menu</a>
+          <a href="#about">About</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="home">
+      <section class="hero">
+        <div class="container hero-content">
+          <div>
+            <p class="eyebrow">Freshly brewed • Warm smiles</p>
+            <h1>Where every cup feels like home.</h1>
+            <p class="hero-text">
+              Sip on specialty coffee, enjoy flaky pastries, and settle in with a
+              calm coastal vibe.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#menu">Explore Menu</a>
+              <a class="btn btn-secondary" href="#contact">Visit Us</a>
+            </div>
+          </div>
+          <div class="hero-card">
+            <h3>Today’s Special</h3>
+            <p>Honey Lavender Latte</p>
+            <span>With oat milk and house-made syrup</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="highlights">
+        <div class="container cards">
+          <article>
+            <h3>Roasted Daily</h3>
+            <p>Single-origin beans sourced for bold, balanced flavor.</p>
+          </article>
+          <article>
+            <h3>Freshly Baked</h3>
+            <p>Golden croissants, muffins, and pastries baked each morning.</p>
+          </article>
+          <article>
+            <h3>Cozy Atmosphere</h3>
+            <p>Soft lighting, mellow music, and plenty of room to linger.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="menu" class="section">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">Signature menu</p>
+            <h2>Favorites crafted for every craving.</h2>
+          </div>
+          <div class="menu-grid">
+            <article class="menu-item">
+              <h3>Espresso</h3>
+              <p>Rich and velvety, served with a smile.</p>
+              <span>$3.50</span>
+            </article>
+            <article class="menu-item">
+              <h3>Flat White</h3>
+              <p>Silky microfoam over a smooth double shot.</p>
+              <span>$4.80</span>
+            </article>
+            <article class="menu-item">
+              <h3>Berry Tart</h3>
+              <p>Buttery pastry layered with berry compote.</p>
+              <span>$4.20</span>
+            </article>
+            <article class="menu-item">
+              <h3>Turkey Sandwich</h3>
+              <p>Fresh greens, tomato, and herb aioli.</p>
+              <span>$8.90</span>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section about-section">
+        <div class="container about-grid">
+          <div>
+            <p class="eyebrow">About us</p>
+            <h2>A neighborhood cafe with a calm, welcoming soul.</h2>
+            <p>
+              Harbor Cafe was born from a love of slow mornings, excellent coffee,
+              and thoughtful comfort food. We believe every visit should feel like
+              a gentle pause from the rush of the day.
+            </p>
+          </div>
+          <div class="about-card">
+            <h3>Open Daily</h3>
+            <p>7:00 AM – 6:00 PM</p>
+            <p>123 Shoreline Avenue</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">Guests love us</p>
+            <h2>What regulars say.</h2>
+          </div>
+          <div class="testimonial-grid">
+            <blockquote>
+              “The latte art is gorgeous, and the pastries are always warm.”
+              <footer>— Maya, weekly visitor</footer>
+            </blockquote>
+            <blockquote>
+              “It feels like the perfect place to read, work, or unwind.”
+              <footer>— Daniel, remote worker</footer>
+            </blockquote>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer id="contact" class="site-footer">
+      <div class="container footer-content">
+        <div>
+          <h3>Visit Harbor Cafe</h3>
+          <p>Bring your laptop, your friends, or your favorite book.</p>
+        </div>
+        <form class="contact-form" id="contact-form">
+          <input type="text" name="name" placeholder="Your name" required />
+          <input type="email" name="email" placeholder="Your email" required />
+          <button class="btn btn-primary" type="submit">Reserve a Table</button>
+          <p class="form-message" aria-live="polite"></p>
+        </form>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
